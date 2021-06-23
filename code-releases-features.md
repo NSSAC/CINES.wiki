@@ -16,6 +16,7 @@
 - Metadata extraction; more parameters.
 - graphs:  directed graphs
 - graphs:  attributed graphs
+- csonnet:  more models in agent-based models
 
 *bug fixes*
 - Plots of undirected networks now have no arrows on them.
