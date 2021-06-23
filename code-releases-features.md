@@ -1,1 +1,16 @@
-test
+**Initial Release 22 June 2021**
+
+- Released with Web Science (WebSci) 2021 Conference Tutorial
+- link to video.
+- Graph structural analysis with SNAP (Stanford).
+- Contagion dynamics on networks.
+- Graph visualizations.
+- Results plotting.
+
+**Release 22 Aug 2021**
+*new features*
+- Landing page.
+- Plots of float-value distributions (e.g., 
+
+*bug fixes*
+- Plots of undirected networks now have no arrows on them.
