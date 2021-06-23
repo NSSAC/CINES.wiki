@@ -17,6 +17,7 @@
 - graphs:  directed graphs
 - graphs:  attributed graphs
 - csonnet:  more models in agent-based models
+- corrections to SNAP methods requiring random number seed.  (The network generators.)
 
 *bug fixes*
 - Plots of undirected networks now have no arrows on them.
