@@ -10,7 +10,11 @@
 **Release 22 Aug 2021**
 *new features*
 - Landing page.
-- Plots of float-value distributions (e.g., 
+- Plots of float-value distributions (e.g., handles properties like clustering coeff. distributions)
+- Multiple curves on general-x-y-scatter plotter.
+- Metadata extraction; more parameters.
+- graphs:  directed graphs
+- graphs:  attributed graphs
 
 *bug fixes*
 - Plots of undirected networks now have no arrows on them.
