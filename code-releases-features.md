@@ -8,6 +8,7 @@
 - Results plotting.
 
 **Release 22 Aug 2021**
+
 *new features*
 - Landing page.
 - Plots of float-value distributions (e.g., handles properties like clustering coeff. distributions)
