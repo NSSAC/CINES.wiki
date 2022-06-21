@@ -1,4 +1,4 @@
-** Global Search Functionality release will hold these functionalities **
+** **Global Search Functionality release will hold these functionalities** **
 
               1.   Added User Icon on main startup page with a dropdown for Login and Register buttons.
               2.   Responsive for Search Icon for all devices.
