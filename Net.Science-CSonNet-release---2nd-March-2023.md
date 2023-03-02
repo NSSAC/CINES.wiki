@@ -1,3 +1,6 @@
+Code is committed to branch - https://github.com/NSSAC/CINES/tree/master-beta
+Branch name - master-beta
+
 Build is deployed on and accessible at:
 URL -  https://ptest.net.science/home
 
