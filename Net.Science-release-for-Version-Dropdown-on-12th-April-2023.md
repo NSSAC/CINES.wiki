@@ -18,7 +18,6 @@ The build contains the following:
 **Git ID 331 - Custom Initial States Properties**
 
        	User would be able to view the custom seeding properties, based on the input graph that is selected.
-       	Please find a following sheet that is mentioned in the git ticket also for the custom properties which are applicable to the directed and undirected graphs at https://docs.google.com/spreadsheets/d/1AVpNhVD43qVs93XmSBAGOt1nEiNgpQ3GirY9tEAxIXI/edit#gid=0
 
 **Git ID 332 - Bug in Metadata viewers**
 
@@ -37,14 +36,16 @@ The build contains the following:
 
 **Note:**
 
-       For CSONnet form, removed the “min” attribute as required.
+       For the CsonNet contagion simulation form, removed the “min” attribute as required.
        Asterisk would not be shown for the min attribute field.
 
 **Known behavior:**
 
-       For static forms – The values of the attributes would not get retained until the user does not select the input file.
+       For static forms when user change the version, the values provided in the form would not be retained if the input file is not selected.
 
 **Known issues:** 
 
-       Sequencing of versions in version Dropdown. Versions contain “-“ in them, and it’s getting difficult to sequence properly, we would again revisit this once you remove the developments version that contains the "-".
+       Intermittent_Sequence of versions displayed in version dropdown is not displayed in descending order, when the user changes the version.
+       Note - This would be fixed once development versions are removed from the version dropdown.
+
 
