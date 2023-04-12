@@ -1,6 +1,6 @@
-The code is committed to the branch - 
+The code is committed to the branch - https://github.com/NSSAC/CINES/tree/master-beta
 
-Branch name - 
+Branch name - master-beta
 
 The build is deployed on ptest at https://ptest.net.science/home
 
@@ -40,4 +40,9 @@ The build contains the following:
        For CSONnet form, removed the “min” attribute as required.
        Asterisk would not be shown for the min attribute field.
 
-**Known issues:**
+**Known behavior:**
+       For static forms – The values of the attributes would not get retained until the user does not select the input file.
+
+**Known issues:** 
+       Sequencing of versions in version Dropdown. Versions contain “-“ in them, and it’s getting difficult to sequence properly, we would again revisit this once you remove the developments version that contains the "-".
+
