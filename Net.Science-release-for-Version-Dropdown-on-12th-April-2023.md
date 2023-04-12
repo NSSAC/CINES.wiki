@@ -41,8 +41,10 @@ The build contains the following:
        Asterisk would not be shown for the min attribute field.
 
 **Known behavior:**
+
        For static forms – The values of the attributes would not get retained until the user does not select the input file.
 
 **Known issues:** 
+
        Sequencing of versions in version Dropdown. Versions contain “-“ in them, and it’s getting difficult to sequence properly, we would again revisit this once you remove the developments version that contains the "-".
 
