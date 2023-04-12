@@ -21,13 +21,13 @@ The build contains the following:
 **Git ID 332 - Bug in Metadata viewers**
 
        	User would be able to view the metadata of the selected file, on click of metadata tab displayed in right pane
-       Note – Metadata tab would not be crashed on click of it.
+                Note – Metadata tab would not be crashed on click of it.
        	User would be able to view “population+text” and “population_network+text” type of metadata for any of the file selected.
 
 **Git ID 333 - not able to access directories in file service to specify a graph in the csonnet task when using ptest.net.science**
 
        	When user clicks on SELECT FILE button and navigates to  Select File pop-up, user would be able to view the list of files.
-       Note – Earlier on Select File, files tab not loading.
+                Note – Earlier on Select File, files tab not loading.
 
 **Git ID 337 - Constant requests for job definitions**
 
