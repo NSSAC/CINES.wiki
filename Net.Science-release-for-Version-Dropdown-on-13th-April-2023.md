@@ -32,7 +32,7 @@ The build contains the following:
 
 **Git ID 337 - Constant requests for job definitions**
 
-       	For “snap_GenRndGnm” only limited API’s would be called when user selects this snap method.
+       	For all dynamic forms, only limited API’s would be called when the user selects any dynamic snap method.
 
 **Note:**
 
