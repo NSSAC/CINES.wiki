@@ -23,12 +23,14 @@ The build contains the following:
 
        	User would be able to view the metadata of the selected file, on click of metadata tab displayed in right pane
                 Note – Metadata tab would not be crashed on click of it.
-       	User would be able to view “population+text” and “population_network+text” type of metadata for any of the file selected.
+               If the file manager config file does not contain the uploaded file type that is present in the file manager tab then the file type would be considered as “text” by default and “Text Viewer” would be used to display the file content.
+        	If any file attribute value in the metadata panel has the type object, JSONTree will be utilized to render the object in a tree-like structure so that it is in a readable format.
+
 
 **Git ID 333 - not able to access directories in file service to specify a graph in the csonnet task when using ptest.net.science**
 
        	When user clicks on SELECT FILE button and navigates to  Select File pop-up, user would be able to view the list of files.
-                Note – Earlier on Select File, files tab not loading.
+                Note – Earlier on Select File, the root folder was not loading.
 
 **Git ID 337 - Constant requests for job definitions**
 
