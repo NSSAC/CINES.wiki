@@ -2,6 +2,8 @@ The code is committed to the branch - https://github.com/NSSAC/CINES/tree/master
 
 Branch name - master-beta
 
+Tagged URL - https://github.com/NSSAC/CINES/releases/tag/Version_Change_Dropdown_Functionality_GIT_337_333_332_331
+
 The build is deployed on ptest at https://ptest.net.science/home
 
 The build contains the following:
