@@ -4,7 +4,7 @@ Branch name - master-beta
 
 The build is deployed on ptest at https://ptest.net.science/home
 
-Tagged URL:https://github.com/NSSAC/CINES/releases/tag/Net.Science_release_for_My_Jobs_list_enhancement_on_17th_May_2023_GIT%23343_%23344
+Tagged URL: https://github.com/NSSAC/CINES/releases/tag/Net.Science_release_for_My_Jobs_list_enhancement_on_17th_May_2023_GIT%23343_%23344
  
 **The build contains the following:**
  
