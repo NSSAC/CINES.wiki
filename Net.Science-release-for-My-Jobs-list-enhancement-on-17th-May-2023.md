@@ -23,10 +23,11 @@ Tagged URL:
 **Note:**
 
       1.	Job list enhancement feature tested for the jobs that are executed from EXCEADS.
-      2.	The arrow would be displayed for those jobs which ran after the “has_children” property gets added, The user would not be able to expand old jobs.
+      2.	The user would be able to expand those jobs which ran after the “has_children” property was created, The user would not be able to expand old jobs because they lack the property.
 
 
 **Known Issue:**
 
-      1.	iPad_The header layout of the my job definition page is not shown throughout from left to right, it’s getting cuts.
-      2.	When the user collapses any job, the application scrolls up automatically. Sahil is working on this fix and we will deploy one build by tomorrow with this fix.
+      1.	iPad_ The header layout of the my job definition page is not presented from left to right, the header is getting clipped, but there is no functionality loss.
+      2.	When the user collapses any job, the application scrolls up automatically. Sahil is working on this issue and we will deploy another build once it is fixed.
+
