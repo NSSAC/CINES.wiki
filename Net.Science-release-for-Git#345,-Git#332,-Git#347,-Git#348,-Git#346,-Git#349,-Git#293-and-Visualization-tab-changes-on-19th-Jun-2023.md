@@ -44,10 +44,13 @@ The build is deployed on ptest at https://ptest.net.science/home
         -         The colors are shown for the files as per their state in the file selection dialog which appears when we select the input file in forms
         - When the user hovers the cursor on the file name, it would show the state of the file
         - Below are the states and their respective colors:
-States	                            Colors
-ready, partial, empty as ""	    blue
-staging, loading	            yellow
-invalid	                            red
+
+   | States 	                            | Colors              |
+   | --------------------------------	    | ------------------- |
+   | 	ready, partial, empty as ""	    | blue	          | 
+   | 	staging, loading               	    | yellow              | 
+   | 	invalid    	                    | red                 | 
+
         - If a file has the state stated below, whether or not it should be selected, is noted below.
           allowedState = {
                'ready'   : true,
