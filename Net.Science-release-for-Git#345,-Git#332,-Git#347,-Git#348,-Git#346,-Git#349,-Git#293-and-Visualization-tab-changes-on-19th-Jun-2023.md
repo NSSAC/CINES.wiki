@@ -58,7 +58,7 @@ The build is deployed on ptest at https://ptest.net.science/home
                'invalid' : false
            }
 
-**Note: **
+**Note:**
 
         1.	Some inputs are yet to be received from Dustin for git 293 (Show file status by color) as color is to be displayed in the File selection dialog box and File Manager. Once it is provided we will do the changes as per the requirements.
         2.	We have tested this git 293 (Show file status by color)  for the ready state since other states are not available in the file manager.
