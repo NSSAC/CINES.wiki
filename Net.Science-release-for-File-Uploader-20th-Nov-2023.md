@@ -92,4 +92,4 @@ Third screen (Summary page)
      • On clicking on “CLOSE” button, user can cancel the uploading.
 
 Known issues:
-Intermittent_when user uploads the file, error toaster “Upload failed for <FILE NAME>: Conflict” is shown and file is uploaded successfully.
+When user uploads the file, error toaster “Upload failed for <FILE NAME>: Conflict” is shown and file is uploaded successfully.
