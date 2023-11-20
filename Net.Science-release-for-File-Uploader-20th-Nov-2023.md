@@ -1,9 +1,12 @@
-Code is committed to master branch.
-Branch Name: 
+File Uploader code is committed to master-beta branch.
+Branch Name: https://github.com/NSSAC/CINES/tree/master-beta
+
+File Uploader contains the following features:
+
 
 GIT ID 352: File Uploader Enhancement
 
-- The file upload popup would be shown when user clicks on the “Upload files” icon in the file manager.
+- The file upload popup would be shown when user clicks on the “Upload files” icon displayed on the File Manager page.
 
 Below details would be shown on click of Upload files
 •	Upload Files header
